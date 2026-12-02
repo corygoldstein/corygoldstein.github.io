@@ -115,3 +115,6 @@ nav a{padding:4px 0;border-bottom:2px solid transparent}nav a.active{color:var(-
 @media(max-width:860px){.hero-grid{grid-template-columns:1fr;gap:28px}.portrait{justify-self:start;max-width:320px;order:-1}.hero-text h1{font-size:clamp(1.5rem,7vw,2.4rem)}}
 
 .quotes blockquote{display:flex;flex-direction:column}.quotes blockquote footer{margin-top:auto;padding:16px 0 0;font:600 .82rem var(--sans);color:var(--teal)}
+
+.teach-lists{margin:8px 0 8px;align-items:start}.teach-lists .sub-h{margin-top:40px;margin-bottom:16px}.cols2.teach-lists .talklist li{display:block}
+@media(max-width:860px){.teach-lists .sub-h{margin-top:32px}}
