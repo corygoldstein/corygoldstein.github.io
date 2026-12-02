@@ -10,3 +10,8 @@ chips.forEach(c=>c.addEventListener('click',()=>{
   const f=c.dataset.filter;
   items.forEach(p=>p.hidden=!(f==='all'||p.dataset.type===f));
 }));
+
+// Highlight current section in the menu
+const links=[...nav.querySelectorAll('a')];
+const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){links.forEach(l=>l.classList.toggle('active',l.getAttribute('href')==='#'+e.target.id))}}),{rootMargin:'-40% 0px -55% 0px'});
+document.querySelectorAll('main section[id]').forEach(s=>spy.observe(s));
