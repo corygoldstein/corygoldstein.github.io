@@ -126,3 +126,4 @@ nav a{padding:4px 0;border-bottom:2px solid transparent}nav a.active{color:var(-
 .hl-role{position:relative;margin:22px 0 8px;font:500 1.05rem var(--sans);color:var(--lime)}
 .hl-title{position:relative;margin:0;font:500 1.55rem/1.3 var(--serif);color:#fff}
 @media(max-width:860px){.research-intro{grid-template-columns:1fr;gap:32px}.highlight{position:relative;top:auto}}
+.figs{justify-self:end;width:100%;max-width:300px}@media(max-width:860px){.figs{justify-self:start}}
