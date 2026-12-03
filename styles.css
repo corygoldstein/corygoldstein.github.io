@@ -127,3 +127,14 @@ nav a{padding:4px 0;border-bottom:2px solid transparent}nav a.active{color:var(-
 .hl-title{position:relative;margin:0;font:500 1.55rem/1.3 var(--serif);color:#fff}
 @media(max-width:860px){.research-intro{grid-template-columns:1fr;gap:32px}.highlight{position:relative;top:auto}}
 .figs{justify-self:end;width:100%;max-width:300px}@media(max-width:860px){.figs{justify-self:start}}
+
+/* testimonial carousel */
+.quotes-head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;margin-bottom:18px}.quotes-head .sub-h{margin-bottom:0}
+.car-ctrl{display:flex;gap:10px;padding-bottom:6px}.car-ctrl[hidden]{display:none}
+.car-btn{width:44px;height:44px;border-radius:50%;border:1px solid var(--teal);background:transparent;color:var(--teal);font:600 1.2rem var(--sans);cursor:pointer;line-height:1}
+.car-btn:hover:not(:disabled){background:var(--teal);color:#fff}.car-btn:disabled{opacity:.35;cursor:default}
+.quotes{display:flex;grid-template-columns:none;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;padding-bottom:14px;scrollbar-width:thin;scrollbar-color:var(--teal) var(--line)}
+.quotes blockquote{flex:0 0 calc((100% - 36px)/3);scroll-snap-align:start}
+@media(max-width:960px){.quotes{grid-template-columns:none}.quotes blockquote{flex-basis:calc((100% - 18px)/2)}}
+@media(max-width:600px){.quotes blockquote{flex-basis:88%}}
+@media(prefers-reduced-motion:reduce){.quotes{scroll-behavior:auto}}
