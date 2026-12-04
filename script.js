@@ -27,3 +27,18 @@ if(qs&&qc){
   qs.addEventListener('scroll',upd,{passive:true});window.addEventListener('resize',upd);upd();
   qs.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){qn.click();e.preventDefault()}if(e.key==='ArrowLeft'){qp.click();e.preventDefault()}});
 }
+
+// SEO: fill in absolute URLs from wherever the site is hosted (GitHub Pages, custom domain, etc.)
+(function(){
+  try{
+    const base=location.origin+location.pathname.replace(/index\.html$/,'');
+    const img=new URL('assets/img/cory-goldstein.jpg',base).href;
+    const set=(sel,attr,val)=>{const e=document.querySelector(sel);if(e)e.setAttribute(attr,val)};
+    set('link[rel=canonical]','href',base);set('meta[property="og:url"]','content',base);
+    set('meta[property="og:image"]','content',img);set('meta[name="twitter:image"]','content',img);
+    const ld=document.getElementById('ld-json');
+    if(ld){const j=JSON.parse(ld.textContent);
+      j['@graph'][0].url=base;j['@graph'][1].url=base;j['@graph'][1].image=img;
+      ld.textContent=JSON.stringify(j);}
+  }catch(e){}
+})();
